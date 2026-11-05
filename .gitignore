@@ -1,0 +1,42 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# ---------- PyInstaller 产物 ----------
+pc/build/
+pc/dist/
+*.spec
+
+# ---------- Keil MDK 编译产物 ----------
+stm32/Objects/
+stm32/Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lst
+*.dep
+*.lnp
+*.htm
+*.sct
+
+# ---------- Keil 个人界面状态（不是工程配置，不该归档） ----------
+*.uvguix.*
+*.uvoptx
+*.bak
+JLinkLog.txt
+RTE/
+
+# ---------- 系统 ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 工程文件必须保留
+!stm32/Project.uvprojx

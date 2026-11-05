@@ -1,0 +1,25 @@
+{
+  // 直接使用已经装好 pyserial 的虚拟环境
+  "python.defaultInterpreterPath": "D:\\venv_oscilloscope\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/pc"
+  ],
+
+  // 源码里有中文注释，统一按 UTF-8 读写，避免 Keil / VSCode 互相看不顺眼
+  "files.encoding": "utf8",
+  "files.autoGuessEncoding": true,
+  "files.eol": "\r\n",
+
+  // C 源码按 C99 解析，减少波浪线误报
+  "C_Cpp.default.cStandard": "c99",
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/stm32/Start",
+    "${workspaceFolder}/stm32/Library",
+    "${workspaceFolder}/stm32/User"
+  ],
+  "C_Cpp.default.defines": [
+    "USE_STDPERIPH_DRIVER",
+    "STM32F10X_MD"
+  ]
+}
